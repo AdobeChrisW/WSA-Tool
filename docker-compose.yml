@@ -1,0 +1,14 @@
+# WSA-Tool - run the scraper with a URL and optional folder name
+# Usage:
+#   docker compose run --rm scraper https://example.com
+#   docker compose run --rm scraper -n my-site https://example.com
+# Output appears in ./output/ on the host.
+
+services:
+  scraper:
+    build: .
+    image: wsa-tool:latest
+    volumes:
+      - ./output:/output
+    # Override CMD with your URL and options (see README)
+    command: ["--help"]

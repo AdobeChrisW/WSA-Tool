@@ -1,0 +1,1 @@
+# No external dependencies - scraper uses Python stdlib and wget (installed in Docker / system).
